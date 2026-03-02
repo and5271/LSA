@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-800 bg-white font-sans antialiased;
+  }
+}
+
+.timeline-line::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  bottom: 0px;
+  left: 20px;
+  width: 2px;
+  background-color: #e5e7eb;
+  z-index: 0;
+}
